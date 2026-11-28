@@ -131,7 +131,7 @@ Let $`|\psi_t\rangle`$ be the normalized purified algorithm state on the no-mark
 
 ```math
 p_t=\langle\psi_t|J|\psi_t\rangle,
-\qquad 0\leq t<T,
+\qquad 0\leq t\lt T,
 ```
 
 at the point immediately before the next query operation. For the purified classical schedule, $`p_t`$ is its no-mark probability of making an actual call in that slot. Hence
