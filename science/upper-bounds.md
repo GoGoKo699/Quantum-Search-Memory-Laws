@@ -289,7 +289,7 @@ For a full prefix, the next bit has equal amplitudes. For the boundary prefix, u
 ```math
 \cos\alpha_k
 =\sqrt{\frac{\min\{c_k,2^{n-k-1}\}}{c_k}},
-\qquad 0\le k<n.
+\qquad 0\le k\lt n.
 ```
 Using the convention $`R_y(\beta)=e^{-i\beta Y/2}`$, apply a Hadamard to the next bit and, conditioned on the previous prefix being $`u_k`$, apply the correction $`R_y(2\alpha_k-\pi/2)`$. This gives the appropriate square roots of the counts in the two child intervals. Prefix equality can be computed and uncomputed with $`O(k)`$ elementary gates and clean ancillas. Summing over $`k`$ gives $`O(n^2)`$ gates. The resulting state is exactly uniform on the valid encodings $`0,\ldots,N-1`$.
 
