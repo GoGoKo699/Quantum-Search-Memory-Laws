@@ -1,0 +1,14 @@
+{
+  "README.md": [
+    "Run the fixed-budget search"
+  ],
+  "science/upper-bounds.md": [
+    "1. The two timing contracts",
+    "2. A phase-only certificate with exact soundness",
+    "4.3 Fixed-budget amplification and both resource bounds",
+    "7. Preparation, known gates, workspace, and output"
+  ],
+  "learning/CHILDS_BRIDGE.md": [
+    "4. A complete phase-only certificate"
+  ]
+}
